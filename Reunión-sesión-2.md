@@ -14,14 +14,14 @@
 
 ## Revisión de estado de tareas en reuniones anteriores
 
-[Issue sobre añadir los participantes al readme](https://github.com/Arquisoft/wichat_es5a/issues/1)
-[Pull Request con los nombres de los participantes añadidos](https://github.com/Arquisoft/wichat_es5a/pull/2)
-[Investigación sobre los LLM](https://github.com/Arquisoft/wichat_es5a/issues/3)
-[Investigación sobre las estrategias de Git](https://github.com/Arquisoft/wichat_es5a/issues/4)
-[Investigación acerca de la documentación del proyecto](https://github.com/Arquisoft/wichat_es5a/issues/5)
-[Investigar y revisar proyectos de otros años](https://github.com/Arquisoft/wichat_es5a/issues/6)
-[Investigar opciones de Bases de Datos para el proyecto](https://github.com/Arquisoft/wichat_es5a/issues/7)
-[Investigar acerca de WikiData](https://github.com/Arquisoft/wichat_es5a/issues/8)
+[Issue sobre añadir los participantes al readme](https://github.com/Arquisoft/wichat_es5a/issues/1) \n
+[Pull Request con los nombres de los participantes añadidos](https://github.com/Arquisoft/wichat_es5a/pull/2) \n
+[Investigación sobre los LLM](https://github.com/Arquisoft/wichat_es5a/issues/3) \n
+[Investigación sobre las estrategias de Git](https://github.com/Arquisoft/wichat_es5a/issues/4) \n
+[Investigación acerca de la documentación del proyecto](https://github.com/Arquisoft/wichat_es5a/issues/5) \n
+[Investigar y revisar proyectos de otros años](https://github.com/Arquisoft/wichat_es5a/issues/6) \n
+[Investigar opciones de Bases de Datos para el proyecto](https://github.com/Arquisoft/wichat_es5a/issues/7) \n
+[Investigar acerca de WikiData](https://github.com/Arquisoft/wichat_es5a/issues/8) \n
 
 ## Descripción de las decisiones tomadas
 
