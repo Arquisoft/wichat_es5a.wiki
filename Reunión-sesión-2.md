@@ -16,7 +16,7 @@ Cervero -> Hacer el punto 4 y 5 de la documentación
 
 Miguel -> Hacer el punto 2 y 7 de la documentación 
 
-Néstor -> Hacer el punto 6 y 7 de la documentación
+Néstor -> Hacer el punto 7 de la documentación
 
 Marcos -> Hacer el punto 6 de la documentación
 
