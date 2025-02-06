@@ -10,7 +10,7 @@
 
 ## Acuerdo en el Reparto de trabajo adoptados para la próxima sesión.
 
-Pablo -> Hacer los puntos 1 y 3 de la documentación #11
+Pablo -> Hacer los puntos 1 y 3 de la documentación
 
 Cervero -> Hacer el punto 4 y 5 de la documentación
 
