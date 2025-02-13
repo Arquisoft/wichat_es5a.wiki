@@ -8,4 +8,9 @@
 - Marcos
 - Gael
 
+Mover el punto 2 de la documentación de la descripción a la documentación.
+Arreglar el error con los diagramas del punto 3.
+Traducir el punto 6 a español.
+Hacer el punto 7.
+
 ## Reparto de la siguiente semana:
