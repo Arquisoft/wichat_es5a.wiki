@@ -28,4 +28,4 @@ Usar MongoDB como base de datos.
 General -> [Rellenar el punto 12 de la documentación (Glosario).](https://github.com/Arquisoft/wichat_es5a/issues/37)
 
 ## Despliegue
-Añadir a nivel de proyecto y dentro de webapp el archivo pasado por whatsapp.
+Añadir a nivel de servicios y dentro de webapp el archivo pasado por whatsapp. Esta indicado que archivo va donde.
