@@ -18,3 +18,11 @@
 Usar MongoDB como base de datos.
 
 ## Reparto de la siguiente semana:
+Pablo -> Hacer el punto 11 de la documentación.
+Cervero -> Hacer el punto 8 de la documentación.
+Gael -> Hacer el punto 8 de la documentación.
+Néstor -> Hacer el punto 9 de la documentación.
+Miguel -> Hacer el punto 10 de la documentación.
+Marcos -> Despliegue
+
+General -> Rellenar el punto 12 de la documentación (Glosario). 
