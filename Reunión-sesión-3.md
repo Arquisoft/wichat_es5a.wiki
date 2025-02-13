@@ -25,4 +25,4 @@ Usar MongoDB como base de datos.
 - Miguel -> [Hacer el punto 10 de la documentación.](https://github.com/Arquisoft/wichat_es5a/issues/32)
 - Marcos -> [Despliegue de la aplicación.](https://github.com/Arquisoft/wichat_es5a/issues/36)
 
-General -> Rellenar el punto 12 de la documentación (Glosario). 
+General -> [Rellenar el punto 12 de la documentación (Glosario).](https://github.com/Arquisoft/wichat_es5a/issues/37) 
