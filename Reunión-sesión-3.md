@@ -15,8 +15,8 @@
 - [Hacer el punto 7.](https://github.com/Arquisoft/wichat_es5a/issues/17)
 
 ## Decisiones
-Usar MongoDB como base de datos.
-Buscar recursos para aprender React.
+- Usar MongoDB como base de datos.
+- Buscar recursos para aprender React.
 
 ## Reparto de la siguiente semana:
 - Pablo -> [Hacer el punto 11 de la documentación.](https://github.com/Arquisoft/wichat_es5a/issues/33)
