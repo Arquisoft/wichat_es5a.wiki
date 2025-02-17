@@ -10,19 +10,19 @@
 
 ## Acuerdo en el Reparto de trabajo adoptados para la próxima sesión.
 
-Pablo -> Hacer los puntos 1 y 3 de la documentación
+Pablo -> Hacer los puntos [1](https://github.com/Arquisoft/wichat_es5a/issues/11) y [3](https://github.com/Arquisoft/wichat_es5a/issues/13) de la documentación
 
-Cervero -> Hacer el punto 4 y 5 de la documentación
+Cervero -> Hacer el punto  [4](https://github.com/Arquisoft/wichat_es5a/issues/14) y [5](https://github.com/Arquisoft/wichat_es5a/issues/15) de la documentación
 
-Miguel -> Hacer el punto 2 y 7 de la documentación 
+Miguel -> Hacer el punto [2](https://github.com/Arquisoft/wichat_es5a/issues/12) y [7](https://github.com/Arquisoft/wichat_es5a/issues/17) de la documentación 
 
-Néstor -> Hacer el punto 7 de la documentación
+Néstor -> Hacer el punto [7](https://github.com/Arquisoft/wichat_es5a/issues/17) de la documentación
 
-Marcos -> Hacer el punto 6 de la documentación
+Marcos -> Hacer el punto [6](https://github.com/Arquisoft/wichat_es5a/issues/16) de la documentación
 
-Gael -> Hacer el punto 4 y 5 de la documentación
+Gael -> Hacer el punto [4](https://github.com/Arquisoft/wichat_es5a/issues/14) y [5](https://github.com/Arquisoft/wichat_es5a/issues/15) de la documentación
 
-El glosario lo irán ampliando todos conforme avance la semana
+El [glosario](https://github.com/Arquisoft/wichat_es5a/issues/37) lo irán ampliando todos conforme avance la semana
 
 ## Revisión de estado de tareas en reuniones anteriores
 
