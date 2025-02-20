@@ -20,6 +20,7 @@
 - Para el prototipo hemos decidido darle prioridad a crear el wikiservice para conectarse a wikidata, crear una interfaz básica del proyecto con React, crear la base de datos a un nivel funcional, utilizar el llm y realizar algo del backend.
  
 - Corregir puntos incorrectos de la documentación
+
 ## Reparto de tareas
 - Pablo -> Crear Frontend
 - Néstor -> Base de datos
