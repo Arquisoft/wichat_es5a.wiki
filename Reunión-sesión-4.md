@@ -24,8 +24,8 @@
 - Pablo -> Crear Frontend
 - Néstor -> Base de datos
 - Cérvero -> LLM
-- Marcos -> Wikidata y preguntas
-- Gael -> Wikidata y preguntas
+- Marcos -> Conexión con Wikidata
+- Gael -> Conexión con Wikidata
 - Miguel -> Backend 
 
 
