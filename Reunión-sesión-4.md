@@ -8,8 +8,8 @@
 - Gael
 ## Correcciones
 - [Poner en español el título del punto 12.](https://github.com/Arquisoft/wichat_es5a/issues/63)
-- [Corregir requisitos punto 1 y dividirlos en funcionales y no funcionales](https://github.com/Arquisoft/wichat_es5a/issues/65)
-- [Unificar nomenclatura punto 3](https://github.com/Arquisoft/wichat_es5a/issues/65)
+- [Corregir requisitos en el punto 1 y dividirlos en funcionales y no funcionales](https://github.com/Arquisoft/wichat_es5a/issues/65)
+- [Unificar nomenclatura del punto 3](https://github.com/Arquisoft/wichat_es5a/issues/65)
 - [Añadir tecnologías en el punto 4](https://github.com/Arquisoft/wichat_es5a/issues/67)
 - [Añadir servicios y corregir el punto 5](https://github.com/Arquisoft/wichat_es5a/issues/68)
 - [Corregir modelo de dominio en el punto 8](https://github.com/Arquisoft/wichat_es5a/issues/69)
