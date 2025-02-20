@@ -13,7 +13,8 @@
 - [Añadir tecnologías en el punto 4](https://github.com/Arquisoft/wichat_es5a/issues/67)
 - [Añadir servicios y corregir el punto 5](https://github.com/Arquisoft/wichat_es5a/issues/68)
 - [Corregir modelo de dominio en el punto 8](https://github.com/Arquisoft/wichat_es5a/issues/69)
-- [Reflejar en el inicio de sesión el historial, la entrada y el historial y concretar la generación de preguntas en el punto 7](https://github.com/Arquisoft/wichat_es5a/issues/71)
+- [Reflejar en el inicio de sesión el historial, la entrada y el historial y concretar la generación de preguntas en el punto 6](https://github.com/Arquisoft/wichat_es5a/issues/71)
+- [Unificar nomenclatura y servicios en el punto 7](https://github.com/Arquisoft/wichat_es5a/issues/69)
 
 ## Decisiones
 - Para facilitar el reparto de tareas usaremos el apartado Projects de github.
