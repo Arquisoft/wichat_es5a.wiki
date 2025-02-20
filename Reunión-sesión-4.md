@@ -11,6 +11,8 @@
 - [Corregir requisitos punto 1 y dividirlos en funcionales y no funcionales](https://github.com/Arquisoft/wichat_es5a/issues/65)
 - [Unificar nomenclatura punto 3](https://github.com/Arquisoft/wichat_es5a/issues/65)
 - [Añadir tecnologías en el punto 4](https://github.com/Arquisoft/wichat_es5a/issues/67)
+- [Añadir servicios y corregir el punto 5](https://github.com/Arquisoft/wichat_es5a/issues/68)
+- [Corregir modelo de dominio](https://github.com/Arquisoft/wichat_es5a/issues/69)
 
 ## Decisiones
 - Para facilitar el reparto de tareas usaremos el apartado Projects de github.
