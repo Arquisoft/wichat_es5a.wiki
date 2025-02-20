@@ -10,15 +10,22 @@
 - [Poner en español el título del punto 12.](https://github.com/Arquisoft/wichat_es5a/issues/63)
 - [Corregir requisitos punto 1 y dividirlos en funcionales y no funcionales](https://github.com/Arquisoft/wichat_es5a/issues/65)
 - [Unificar nomenclatura punto 3](https://github.com/Arquisoft/wichat_es5a/issues/65)
+- [Añadir tecnologías en el punto 4](https://github.com/Arquisoft/wichat_es5a/issues/67)
 
 ## Decisiones
 -Para facilitar el reparto de tareas usaremos el apartado Projects de github.
 
 -Estudiar React para la interfaz, mongodb para aprender su funcionamiento y como interactúa con el despliegue y el llm para aprender su funcionamiento .
 
--Para el prototipo hemos decidido darle prioridad a crear el wikiservice para conectarse a wikidata, crear una interfaz básica del proyecto, crear la base de datos a un nivel funcional, utilizar el llm.
+-Para el prototipo hemos decidido darle prioridad a crear el wikiservice para conectarse a wikidata, crear una interfaz básica del proyecto con React, crear la base de datos a un nivel funcional, utilizar el llm y realizar algo del backend.
  
 -Corregir puntos incorrectos de la documentación
 ## Reparto de tareas
+- Pablo -> Crear Frontend
+- Néstor -> Base de datos
+- Cérvero -> LLM
+- Marcos -> Wikidata y preguntas
+- Gael -> Wikidata y preguntas
+- Miguel -> Backend 
 
 
