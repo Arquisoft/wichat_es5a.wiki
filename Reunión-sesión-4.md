@@ -13,13 +13,13 @@
 - [Añadir tecnologías en el punto 4](https://github.com/Arquisoft/wichat_es5a/issues/67)
 
 ## Decisiones
--Para facilitar el reparto de tareas usaremos el apartado Projects de github.
+- Para facilitar el reparto de tareas usaremos el apartado Projects de github.
 
--Estudiar React para la interfaz, mongodb para aprender su funcionamiento y como interactúa con el despliegue y el llm para aprender su funcionamiento .
+- Estudiar React para la interfaz, mongodb para aprender su funcionamiento y como interactúa con el despliegue y el llm para aprender su funcionamiento .
 
--Para el prototipo hemos decidido darle prioridad a crear el wikiservice para conectarse a wikidata, crear una interfaz básica del proyecto con React, crear la base de datos a un nivel funcional, utilizar el llm y realizar algo del backend.
+- Para el prototipo hemos decidido darle prioridad a crear el wikiservice para conectarse a wikidata, crear una interfaz básica del proyecto con React, crear la base de datos a un nivel funcional, utilizar el llm y realizar algo del backend.
  
--Corregir puntos incorrectos de la documentación
+- Corregir puntos incorrectos de la documentación
 ## Reparto de tareas
 - Pablo -> Crear Frontend
 - Néstor -> Base de datos
