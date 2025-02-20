@@ -7,7 +7,6 @@
 - Marcos
 - Gael
 ## Correcciones
-- [Poner en español el título del punto 12.](https://github.com/Arquisoft/wichat_es5a/issues/63)
 - [Corregir requisitos en el punto 1 y dividirlos en funcionales y no funcionales](https://github.com/Arquisoft/wichat_es5a/issues/65)
 - [Unificar nomenclatura del punto 3](https://github.com/Arquisoft/wichat_es5a/issues/65)
 - [Añadir tecnologías en el punto 4](https://github.com/Arquisoft/wichat_es5a/issues/67)
@@ -16,6 +15,7 @@
 - [Reflejar en el inicio de sesión el historial, la entrada y el historial y concretar la generación de preguntas en el punto 6](https://github.com/Arquisoft/wichat_es5a/issues/71)
 - [Unificar nomenclatura y servicios en el punto 7](https://github.com/Arquisoft/wichat_es5a/issues/69)
 - [Concretar más la redacción en el punto 10](https://github.com/Arquisoft/wichat_es5a/issues/69)
+- [Poner en español el título del punto 12.](https://github.com/Arquisoft/wichat_es5a/issues/63)
 
 ## Decisiones
 - Para facilitar el reparto de tareas usaremos el apartado Projects de github.
