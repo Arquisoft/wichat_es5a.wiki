@@ -13,6 +13,8 @@
  
 - Corregir puntos incorrectos de la documentación.
 
+- Crear un grupo de Discord para empezar a comunicarnos por esa vía.
+
 ## Reparto de tareas
 - Frontend (configurar el router, implementar el diseño de la aplicación con CSS, implementar las ventanas que ya han sido diseñadas para la ventana principal, juego...) -> Pablo, Cervero
 - BBDD (Entender el funcionamiento de MongoDB de como introducir y extraer información) -> Néstor
