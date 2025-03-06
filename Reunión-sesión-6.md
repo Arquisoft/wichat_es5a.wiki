@@ -9,7 +9,7 @@
 
 ## Acuerdo en el Reparto de trabajo adoptados para la próxima sesión.
 
-Cervero--->Arreglar el Front-End de la ventana de Juego, añadirle css y probar su despliegue en local. Añadir generación de pistas mediante LLM
+Cervero--->Añadir css a la ventana de juego. Añadir generación de pistas mediante LLM
 
 Pablo-----> Conectar Back-End con Front-End para que aparezcan las preguntas. Encargarse de la sesión de usuario.
 
