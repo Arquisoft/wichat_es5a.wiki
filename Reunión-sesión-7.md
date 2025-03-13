@@ -11,15 +11,15 @@
 
 Cervero---> Arreglar ventana Game. Implementar ventana de modos de juego y algunos modos. Tests. 
 
-Pablo-----> Arreglar generación de preguntas en el juego. Tests.
+Pablo-----> Arreglar generación de preguntas en el juego. Empezar a mirar lo de la API. Tests.
 
 Gael----> Arreglar la LLM y mirar hacerlo como un chat conversacional. Comodín de la llamada. Tests.
 
 Néstor----> Checkear la implementación de la BBDD. Hacer el formulario apto para admitir el correo. Empezar el perfil. Tests.
 
-Marcos-----> Más temáticas en WikiData. Tests
+Marcos-----> Más temáticas en WikiData. Tests.
 
-Miguel-----> Empezar el perfil. Tests.
+Miguel-----> Empezar el perfil. Crear prototipo de ventana del juego. Tests.
 
 ## Revisión de estado de tareas en reuniones anteriores
 - Revisar toda la documentación.
@@ -43,3 +43,4 @@ Miguel-----> Empezar el perfil. Tests.
 - Guardar datos del concurso de los usuarios en BBDD.
 - Crear prototipo de ventana y estilo de la aplicación.
 - Ranking.
+- Que el usuario pueda cambiar la contraseña, el nombre de usuario.
