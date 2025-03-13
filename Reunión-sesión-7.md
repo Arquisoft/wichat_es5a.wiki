@@ -9,17 +9,17 @@
 
 ## Acuerdo en el Reparto de trabajo adoptados para la próxima sesión.
 
-Cervero--->
+Cervero---> Arreglar ventana Game. Implementar ventana de modos de juego y algunos modos. Tests. 
 
-Pablo----->
+Pablo-----> Arreglar generación de preguntas en el juego. Tests.
 
-Gael---->
+Gael----> Arreglar la LLM y mirar hacerlo como un chat conversacional. Tests.
 
-Néstor---->
+Néstor----> Checkear la implementación de la BBDD.
 
-Marcos----->
+Marcos-----> Más temáticas en WikiData. Tests
 
-Miguel----->
+Miguel-----> Tests.
 
 ## Revisión de estado de tareas en reuniones anteriores
 - Revisar toda la documentación.
@@ -42,3 +42,4 @@ Miguel----->
 - Barra de navegación.
 - Guardar datos del concurso de los usuarios en BBDD.
 - Crear prototipo de ventana y estilo de la aplicación.
+- Ranking.
