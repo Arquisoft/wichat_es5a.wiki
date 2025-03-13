@@ -13,7 +13,7 @@ Cervero---> Arreglar ventana Game. Implementar ventana de modos de juego y algun
 
 Pablo-----> Arreglar generación de preguntas en el juego. Empezar a mirar lo de la API. Tests Gateway.
 
-Gael----> Arreglar la LLM y mirar hacerlo como un chat conversacional. Comodín de la llamada. Tests WikiService.
+Gael----> Arreglar la LLM y mirar hacerlo como un chat conversacional. Comodín de la llamada. Cambiar la API Key. Tests WikiService.
 
 Néstor----> Checkear la implementación de la BBDD. Hacer el formulario apto para admitir el correo. Empezar el perfil. Tests Game.
 
