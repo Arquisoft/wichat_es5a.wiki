@@ -41,3 +41,4 @@ Miguel----->
 - API para acceder a los datos.
 - Barra de navegación.
 - Guardar datos del concurso de los usuarios en BBDD.
+- Crear prototipo de ventana y estilo de la aplicación.
