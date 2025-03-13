@@ -13,13 +13,13 @@ Cervero---> Arreglar ventana Game. Implementar ventana de modos de juego y algun
 
 Pablo-----> Arreglar generación de preguntas en el juego. Tests.
 
-Gael----> Arreglar la LLM y mirar hacerlo como un chat conversacional. Tests.
+Gael----> Arreglar la LLM y mirar hacerlo como un chat conversacional. Comodín de la llamada. Tests.
 
-Néstor----> Checkear la implementación de la BBDD.
+Néstor----> Checkear la implementación de la BBDD. Hacer el formulario apto para admitir el correo. Empezar el perfil. Tests.
 
 Marcos-----> Más temáticas en WikiData. Tests
 
-Miguel-----> Tests.
+Miguel-----> Empezar el perfil. Tests.
 
 ## Revisión de estado de tareas en reuniones anteriores
 - Revisar toda la documentación.
