@@ -9,17 +9,17 @@
 
 ## Acuerdo en el Reparto de trabajo adoptados para la próxima sesión.
 
-Cervero---> Arreglar ventana Game. Implementar ventana de modos de juego y algunos modos. Tests. 
+Cervero---> Arreglar ventana Game. Implementar ventana de modos de juego y algunos modos. Tests Login. 
 
-Pablo-----> Arreglar generación de preguntas en el juego. Empezar a mirar lo de la API. Tests.
+Pablo-----> Arreglar generación de preguntas en el juego. Empezar a mirar lo de la API. Tests Gateway.
 
-Gael----> Arreglar la LLM y mirar hacerlo como un chat conversacional. Comodín de la llamada. Tests.
+Gael----> Arreglar la LLM y mirar hacerlo como un chat conversacional. Comodín de la llamada. Tests WikiService.
 
-Néstor----> Checkear la implementación de la BBDD. Hacer el formulario apto para admitir el correo. Empezar el perfil. Tests.
+Néstor----> Checkear la implementación de la BBDD. Hacer el formulario apto para admitir el correo. Empezar el perfil. Tests Game.
 
-Marcos-----> Más temáticas en WikiData. Tests.
+Marcos-----> Más temáticas en WikiData. Arreglar el despliegue. Tests AddUser y e2e AddUser.
 
-Miguel-----> Empezar el perfil. Crear prototipo de ventana del juego. Tests.
+Miguel-----> Empezar el perfil. Crear prototipo de ventana del juego. Tests Game.
 
 ## Revisión de estado de tareas en reuniones anteriores
 - Revisar toda la documentación.
