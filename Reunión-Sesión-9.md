@@ -21,11 +21,19 @@ Miguel-----> Pantalla de perfil, reajustar elementos del game para evitar hacer 
 
 ## Descripción de las decisiones tomadas
 -Cambiar algunas temáticas de juego
+
 -Arreglar error de carga en la pantalla de Game -> El botón siguiente debe estar deshabilitado antes de que salga la primera pregunta
+
 -Subir coverage de los tests
+
 -Cambiar logo y cambiar la interfaz de la ventana de tipos de juego
+
 -Arreglar posibles preguntas repetidas
+
 -Añadir email y comprobación de tamaño y formato de nombre
+
 -Pantalla de perfil -> Hacer que funcione
+
 -Reajustar tamaños de la interfaz de game para que no haya que hacer scroll para poder jugar
+
 -Crear ranking
