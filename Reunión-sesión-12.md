@@ -11,8 +11,7 @@
 
 - Cervero -----> Test de carga con Gatling. Preparar la documentación para la presentación
 
-- Pablo -------> Poner estilos en el history y ranking, Arreglar los test del wikiservice y añadir los test de wiki y history, Actualizar documentación de la API, Actualizar documentación de la API
-
+- Pablo -------> Poner estilos en el history y ranking, Arreglar los test del wikiservice y añadir los test de wiki y history, Actualizar documentación de la API
 - Gael --------> Monitorización de la aplicación, Poner en el menú principal un botón de como jugar, que te diga como jugar al juego, Arreglar el cierre del chat del LLM en el juego
 
 - Marcos ------> Internacionalizar la parte de wikidata y LLM, Hacer test e2e.
